@@ -4,7 +4,7 @@ gemspec
 
 gem "datadog_api_client"
 
-gem "rake", "~> 13.2"
+gem "rake", "~> 13.3"
 gem "rspec", "~> 3.13"
 
 gem "rubocop"
